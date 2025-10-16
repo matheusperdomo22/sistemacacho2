@@ -1,0 +1,105 @@
+[
+  {
+    "id": 1,
+    "nome": "Uncharted 4: A Thief’s End",
+    "descricao": "A última aventura de Nathan Drake, repleta de ação cinematográfica e locais exóticos.",
+    "preco": 149.90,
+    "categoria": "Aventura",
+    "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202010/2620/eIO6Ka26JChNo8KaFi7wON4L.jpg"
+  },
+  {
+    
+    "id": 2,
+    "nome": "Starfield",
+    "descricao": "Um RPG espacial da Bethesda com exploração de planetas, criação de naves e narrativa expansiva.",
+    "preco": 249.90,
+    "categoria": "RPG",
+    "imagem": "https://cdn.wccftech.com/wp-content/uploads/2022/02/Starfield-game-HD-scaled.jpg"
+  },
+  {
+    
+    "id": 10,
+    "nome": "Assassin’s Creed Mirage",
+    "descricao": "Volte às origens da franquia em uma aventura ambientada em Bagdá, cheia de furtividade e ação.",
+    "preco": 249.90,
+    "categoria": "Ação",
+    "imagem": "https://images.wallpapersden.com/image/download/ubisoft-assassin-s-creed-mirage-2023-game-poster_bWtnbmeUmZqaraWkpJRnZWltrWZmamc.jpg"
+   
+  },
+  {
+    "id": 4,
+    "nome": "The Legend of Zelda: Tears of the Kingdom",
+    "descricao": "A sequência épica de Breath of the Wild com liberdade total e novos poderes.",
+    "preco": 349.90,
+    "categoria": "Aventura",
+    "imagem": "https://wp-uploads.qualbert.com/2023/06/Tears-of-the-Kingdom-wallpaper.jpg"
+  },
+  {
+    "id": 5,
+    "nome": "Hogwarts Legacy",
+    "descricao": "Descubra o mundo mágico de Hogwarts em um RPG de ação com liberdade para explorar e criar sua história.",
+    "preco": 319.90,
+    "categoria": "Aventura",
+    "imagem": "https://cdn.wccftech.com/wp-content/uploads/2022/07/EGS_HogwartsLegacy_AvalancheSoftware.jpg"
+  },
+  {
+    "id": 6,
+    "nome": "Red Dead Redemption 2",
+    "descricao": "A saga do fora da lei Arthur Morgan em um dos mundos abertos mais realistas já feitos.",
+    "preco": 199.90,
+    "categoria": "Aventura",
+    "imagem": "https://img.hype.games/cdn/2db186b8-c5bf-46d2-823b-8b11fbd31a5bRed-Dead-Redemption-2-Special-Edition-Cover.jpg"
+  },
+  {
+    "id": 7,
+    "nome": "Elden Ring",
+    "descricao": "Um dos RPGs mais premiados da história, criado pela FromSoftware com mundo aberto e desafios épicos.",
+    "preco": 279.90,
+    "categoria": "RPG",
+    "imagem": "https://cdn.wccftech.com/wp-content/uploads/2025/01/elden-ring-nightreign-HD-scaled.jpg"
+  },
+  {
+    "id": 8,
+    "nome": "Baldur’s Gate 3",
+    "descricao": "Um RPG baseado em Dungeons & Dragons com liberdade total de escolhas e narrativa complexa.",
+    "preco": 289.90,
+    "categoria": "RPG",
+    "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202302/2322/81984c360ac03b8a837792b30f623ea47e3e59e1dc562d25.jpg"
+  },
+  {
+    "id": 9,
+    "nome": "Cyberpunk 2077",
+    "descricao": "Após várias melhorias, o jogo se tornou um dos maiores RPGs de ficção científica.",
+    "preco": 159.90,
+    "categoria": "RPG",
+    "imagem": "https://www.cyberpunk.net/build/images/social-thumbnail-en-ddcf4d23.jpg"
+  },
+  {
+
+    "id": 10,
+    "nome": "Call of Duty: Warzone",
+    "descricao": "Experiência gratuita de tiro com modos intensos e realismo cinematográfico.",
+    "preco": 0.00,
+    "categoria": "Ação",
+    "imagem": "https://wallpapers.com/images/hd/call-of-duty-warzone-4k-poster-jij79ziyns3oegfu.jpgg"
+
+  },
+  {
+    "id": 11,
+    "nome": "Grand Theft Auto V",
+    "descricao": "Explore Los Santos e viva uma história de crimes e ação no clássico da Rockstar.",
+    "preco": 159.90,
+    "categoria": "Ação",
+    "imagem": "https://cdn2.unrealengine.com/Diesel%2Fproductv2%2Fgrand-theft-auto-v%2Fhome%2FGTAV_EGS_Artwork_1920x1080_Hero-Carousel_V06-1920x1080-1503e4b1320d5652dd4f57466c8bcb79424b3fc0.jpg"
+  },
+  {
+    
+    "id": 12,
+    "nome": "God of War: Ragnarök",
+    "descricao": "Kratos enfrenta deuses nórdicos em uma jornada emocionante e visualmente impressionante.",
+    "preco": 299.90,
+    "categoria": "Ação",
+    "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202207/1117/4uH3OH4dQtHMe2gmdFuth02u.jpg"
+
+  }
+]
